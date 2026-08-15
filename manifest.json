@@ -1,0 +1,21 @@
+{
+  "name": "صدقة",
+  "short_name": "صدقة",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d4af37",
+  "description": "منصة صدقة الإسلامية - أذكار المسلم والقرآن الكريم",
+  "icons": [
+    {
+      "src": "Logoo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "Logoo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
